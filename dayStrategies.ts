@@ -84,7 +84,6 @@ const strategyMap: Record<string, DayStrategy> = {
   "quarta-feira": Quarta,
   "quinta-feira": Quinta,
   "sexta-feira": Sexta,
-  sabado: Sabado,
   sábado: Sabado,
   domingo: Domingo,
 };
